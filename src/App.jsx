@@ -1,122 +1,81 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const nombre = "Ángel Daniel";
+  const carrera = "Ingeniería en Sistemas";
+  const edad = 21;
+  const color = "#ffffff";
+
+  const mensaje = edad >= 18 ? "Eres Mayor de edad" : "Eres menor de edad";
 
   return (
-    <>
-      <section id="center">
-        <h2>Ángel Daniel García De Lara</h2>
-        <div className="hero">          
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
+    <div
+      style={{
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        height: "100vh",
+        background: "linear-gradient(135deg, #667eea, #764ba2)",
+      }}
+    >
+      <div
+        style={{
+          backgroundColor: color,
+          padding: "30px",
+          borderRadius: "20px",
+          width: "320px",
+          textAlign: "center",
+          boxShadow: "0px 8px 20px rgba(0,0,0,0.25)",
+          border: "1px solid rgba(255,255,255,0.2)",
+        }}
+      >
+        <h1
+          style={{
+            color: "#4a4a4a",
+            marginBottom: "20px",
+          }}
         >
-          Count is {count}
-        </button>
-      </section>
+          Mi Perfil
+        </h1>
 
-      <div className="ticks"></div>
+        <img
+          src="/imagenes/yo.JPG"
+          alt="Mi foto"
+          style={{
+            width: "150px",
+            height: "150px",
+            borderRadius: "50%",
+            objectFit: "cover",
+            marginBottom: "15px",
+            border: "4px solid #667eea",
+          }}
+        />
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+        <p style={{ color: "#333", fontSize: "16px" }}>
+          <strong>Nombre:</strong> {nombre}
+        </p>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        <p style={{ color: "#333", fontSize: "16px" }}>
+          <strong>Carrera:</strong> {carrera}
+        </p>
+
+        <p style={{ color: "#333", fontSize: "16px" }}>
+          <strong>Edad:</strong> {edad}
+        </p>
+
+        <p
+          style={{
+            marginTop: "15px",
+            color: "#764ba2",
+            fontWeight: "bold",
+            fontSize: "17px",
+          }}
+        >
+          {mensaje}
+        </p>
+      </div>
+    </div>
+  );
 }
 
-export default App
+export default App;

@@ -7,13 +7,15 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  gap: 25px;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  padding: 30px;
   background: linear-gradient(135deg, #667eea, #764ba2);
 }
 
 .card {
   background-color: white;
-  padding: 30px;
   border-radius: 20px;
   width: 320px;
   text-align: center;
